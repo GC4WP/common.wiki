@@ -5,6 +5,9 @@
     + [提问指南](Hb4Ask)
     + [向大妈提问的技巧](How2askDama)
     + [禁止事项清单](HbNotDoIt)
+- 公开课 [组织指南](HbOnlineClassroom)/[直播台本](HbOMlivescript)
+    + 斗鱼+OBS[技巧](OBSuggest)/[配置](OBSsetting)
+    + [CLI分屏演示录制手册](HbTermRecordUsage)
 
 **参考**: 
 
