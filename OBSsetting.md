@@ -67,9 +67,9 @@
 
 登录开智斗鱼账号
 
->斗鱼账号:openmindclub
+>账号:XXXX
 
->密码:openmindclub2010
+>密码:XXXX
 
 进[个人直播中心](http://www.douyutv.com/room/my),拉到最下面,点击'开始直播'
 
