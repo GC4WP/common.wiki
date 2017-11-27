@@ -1,3 +1,17 @@
+**公约**: 
+
+- 
+
+**嗯哼**: 
+
+- **[大妈使用指南](HbDamaUsage)**
+    + [提问指南](Hb4Ask)
+    + [向大妈提问的技巧](How2askDama)
+    + [禁止事项清单](HbNotDoIt)
+- 公开课 [组织指南](HbOnlineClassroom)/[直播台本](HbOMlivescript)
+    + 斗鱼+OBS[技巧](OBSuggest)/[配置](OBSsetting)
+    + [CLI分屏演示录制手册](HbTermRecordUsage)
+
 **备课**: 
 
 - 一期学员二进宫理由：
@@ -12,16 +26,6 @@
 - ...
 
 其他同学如果写过，请修改补充。谢谢。
-
-**嗯哼**: 
-
-- **[大妈使用指南](HbDamaUsage)**
-    + [提问指南](Hb4Ask)
-    + [向大妈提问的技巧](How2askDama)
-    + [禁止事项清单](HbNotDoIt)
-- 公开课 [组织指南](HbOnlineClassroom)/[直播台本](HbOMlivescript)
-    + 斗鱼+OBS[技巧](OBSuggest)/[配置](OBSsetting)
-    + [CLI分屏演示录制手册](HbTermRecordUsage)
 
 **参考**: 
 
