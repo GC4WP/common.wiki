@@ -87,6 +87,7 @@ baseline for 2016.7.4 reverse order by weekly
 - 日常交流 ~ daily
 - 内部讨论 ~ issue
 - 课件群口 ~ draft
+- 课程讲义 ~ material
 - …
 
 
