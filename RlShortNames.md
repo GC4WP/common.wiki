@@ -1,5 +1,5 @@
 # Rules for Short Name
-~ for quickly logging everythings
+~ for quickly logging everythings <-- [禁止事项清单](https://github.com/GC4WP/common/wiki/HbNotDoIt)
 
 ## WikiName
 ~ [Wikka Documentation: What is a WikiName ?](http://docs.wikkawiki.org/WikiName)
